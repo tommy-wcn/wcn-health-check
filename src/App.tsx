@@ -274,6 +274,7 @@ function App() {
 
         {/* Header */}
         <div className="max-w-5xl mx-auto mb-4 text-center">
+          <img src="/wcn-logo.png" alt="Wildlife Conservation Network" className="h-10 md:h-12 w-auto mx-auto mb-3" />
           <h1 className="text-xl md:text-2xl font-bold text-white tracking-tight mb-2">
             {t.title} <span className="bg-gradient-to-r from-emerald-400 via-teal-400 to-cyan-400 bg-clip-text text-transparent">{t.subtitle}</span>
           </h1>
